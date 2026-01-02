@@ -1,0 +1,11 @@
+# --- .NET / Visual Studio ---
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+
+# --- Node.js / Angular / React ---
+node_modules/
+dist/
+.env
